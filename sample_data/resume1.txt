@@ -1,0 +1,18 @@
+
+    JOHN DOE - Senior ML Engineer
+    
+    Experience:
+    - 7 years in AI/ML development
+    - Senior ML Engineer at TechCorp (2020-2024)
+    - ML Engineer at DataSoft (2017-2020)
+    
+    Skills: Python, TensorFlow, PyTorch, SQL, AWS, Docker, Kubernetes, NLP
+    
+    Education:
+    - M.S. in Computer Science, Stanford University
+    - B.S. in Computer Science, UC Berkeley
+    
+    Projects:
+    - Developed production RAG system with 95% accuracy
+    - Built computer vision pipeline for autonomous vehicles
+    

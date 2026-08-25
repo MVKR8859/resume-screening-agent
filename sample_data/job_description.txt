@@ -1,0 +1,24 @@
+
+    JOB DESCRIPTION: Senior AI Engineer
+    
+    We are looking for an experienced AI Engineer to join our team.
+    
+    Requirements:
+    - 5+ years of experience in software development
+    - 3+ years in AI/ML development
+    - Strong proficiency in Python
+    - Experience with machine learning frameworks (TensorFlow, PyTorch)
+    - Knowledge of NLP and computer vision
+    - Experience with cloud platforms (AWS, GCP, or Azure)
+    - Strong SQL and data analysis skills
+    - Experience with deployment and MLOps
+    
+    Responsibilities:
+    - Design and implement AI solutions
+    - Work with cross-functional teams
+    - Mentor junior engineers
+    
+    Nice to have:
+    - Experience with LLMs and RAG systems
+    - Experience with Docker and Kubernetes
+    

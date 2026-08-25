@@ -1,0 +1,18 @@
+
+    JANE SMITH - Data Scientist
+    
+    Experience:
+    - 4 years in data science
+    - Data Scientist at DataCorp (2021-2024)
+    - Junior Data Scientist at AnalyticsPro (2020-2021)
+    
+    Skills: Python, R, SQL, Tableau, Machine Learning, Statistics
+    
+    Education:
+    - M.S. in Data Science, Columbia University
+    - B.S. in Mathematics, University of Toronto
+    
+    Projects:
+    - Customer segmentation using ML
+    - A/B testing platform development
+    
